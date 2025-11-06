@@ -1,0 +1,11 @@
+{
+  "user": {
+    "name": "Yoshua Soto",
+    "role": "Developer",
+    "skills": ["TypeScript", "React", "Next.js"]
+  },
+  "project": {
+    "title": "Falcon Studio",
+    "objective": "Crear soluciones IA con tecnología moderna"
+  }
+}
